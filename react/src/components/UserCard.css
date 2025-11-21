@@ -1,0 +1,48 @@
+.user-card {
+  padding: 20px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* Hover effect */
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+}
+
+/* highlight effect */
+/* .user-card.highlight {
+  border: 2px solid #4CAF50;
+  background: #e9ffe9; */
+
+
+/* Badge */
+/* .badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 12px;
+} */
+
+/* Toggle button */
+.desc-btn {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.description {
+  margin-top: 12px;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 10px;
+}
